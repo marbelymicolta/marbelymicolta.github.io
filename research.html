@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research by Marbely Micolta.">
+  <title>Research — Marbely Micolta</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="subpage.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="wordmark" href="index.html#top" aria-label="Marbely Micolta home">Marbely Micolta</a>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="index.html#about">About</a>
+        <a href="research.html">Research</a>
+        <a href="arepas.html">AREPAS</a>
+        <a href="outreach.html">Outreach</a>
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="menu" type="button" aria-controls="site-nav" aria-expanded="false">Menu +</button>
+    </header>
+  </div>
+  <main>
+    <section class="page-hero page-hero--sage">
+      <div class="wrap">
+        <h1>Research</h1>
+        <p>My research explores the physical and chemical processes that shape the composition and 
+            evolution of rocky material in the inner regions of protoplanetary disks—within about 10 AU
+             of the central star. I combine observations at different wavelengths from ground-based and 
+             space telescopes with theoretical models to investigate how this material moves and changes 
+             over the disk's lifetime — and how those processes shape planet formation.
+             <!-- These processes help shape the building blocks of planets. -->
+            </p>
+        <p><a class="text-link" href="https://ui.adsabs.harvard.edu/search/p_=0&amp;q=author%3A%22Micolta%2C%20Marbely%22&amp;sort=date%20desc%2C%20bibcode%20desc" target="_blank" rel="noreferrer">Full publication list on NASA ADS ↗</a></p>
+      </div>
+    </section>
+    <section class="research-overview-panel" aria-label="Research overview figure">
+      <figure class="research-overview-figure">
+        <img src="assets/research/proposal-fig-eso.png" alt="Schematic of a protoplanetary disk, from magnetospheric accretion flows and the dust wall to the snow line and outer disk" width="1432" height="591">
+        <figcaption>Schematic of a protoplanetary disk, highlighting the regions and processes that motivate my research questions: How does rocky material move and change in the inner disk (within 10 AU of the star, where 98% of detected exoplanets lie), and how do these processes both influence and respond to planet formation?</figcaption>
+      </figure>
+    </section>
+    <section class="research-project-panel research-project-panel--wide-figure" aria-labelledby="accretion-flows-title">
+      <div class="research-panel-copy">
+        <!-- <p class="eyebrow">Research · Project highlight</p> -->
+        <h2 id="accretion-flows-title">Using the accretion flows to probe dust evolution in T Tauri stars</h2>
+        <p>T Tauri stars (TTS) are young, low-mass stars that can accrete material from their surrounding 
+            protoplanetary disks. Their magnetic fields channel gas from the inner disk onto the star, carrying elements that have not been
+              trapped or lost farther out in the disk.</p>
+        <p>My research uses the broad emission lines produced in these
+               accretion flows to probe the chemical composition of the inner disk. This approach provides insight into
+                the material reaching the star without relying on detailed models of the disk's structure or the
+                 distribution of individual elements.</p>
+      </div>
+      <figure class="research-panel-image research-panel-image--figure">
+        <img src="assets/research/magneto_spec.png" alt="Diagram of magnetospheric accretion onto a T Tauri star, with an example spectrum labeling the emission lines produced in each region" width="1440" height="856">
+        <figcaption>Top: Adapted from Hartmann et al. 2016. Bottom: Created by Juan M. Alcalá.</figcaption>
+      </figure>
+      <div class="research-panel-copy research-panel-full">
+        <p>As part of my research, I built an extensive grid of models for the strongest emission lines in T Tauri stars.
+          The full dataset is publicly available through AREPAS, an interactive app. Here are a few highlights from this work:</p>
+        <a class="research-panel-link" href="arepas.html">Explore AREPAS</a>
+      </div>
+    </section>
+    <section class="section wrap" aria-label="Research projects">
+      <div class="project-list">
+        <article class="research-project"><div class="research-figure"><img src="assets/research/fig3.png" alt="Hα and Ca II emission-line profiles of two T Tauri stars in Chamaeleon I" width="4483" height="2976" loading="lazy"></div>
+            <div><span class="eyebrow">First look at Ca depletion in T Tauri stars</span>
+                <h3>Detecting Ca depletion with line profiles</h3>
+                <p> The figure above compares emission lines from two T Tauri stars in the Chamaeleon I star-forming region. 
+                    Their similar Hα fluxes and broad, high-velocity wings suggest comparable accretion conditions. 
+                    Yet T28 has much weaker and narrower emission lines from singly ionized calcium (Ca II). 
+                    Under these conditions, the weak Ca II emission suggests that calcium is depleted in the accretion 
+                    flows and therefore in the inner disk gas.</p>
+                    <a class="research-button" href="https://iopscience.iop.org/article/10.3847/1538-4357/acde52" 
+                    target="_blank" rel="noreferrer">Micolta et al. 2023, ApJ, 953, 177</a>
+            </div></article>
+        <article class="research-project"><div class="research-figure"><img src="assets/research/fig2.png" alt="Calcium abundances of T Tauri stars in three star-forming regions plotted against age" width="1787" height="1301" loading="lazy"></div>
+            <div><span class="eyebrow">Ca depletion across T Tauri star populations</span>
+                <h3>Ca depletion is common and changes with age</h3>
+                <p>The figure above shows calcium abundances estimated from Ca II emission lines in T Tauri stars across three star-forming regions.
+                    Ca depletion is common across this population of protoplanetary disks, rather than limited to a few individual systems. 
+                    The results also suggest a tentative trend with age: all of the older disks show strong depletion, while younger disks span
+                     a wide range of calcium abundances. </p>
+                     <a class="research-button" href="https://iopscience.iop.org/article/10.3847/1538-4357/ad8884" 
+                     target="_blank" rel="noreferrer">Micolta et al. 2024, ApJ, 976, 251</a>
+                    <a class="research-button" href="https://youtu.be/4tZZAzdxzS0?si=M7_k3M6F_KnruiOu" 
+                     target="_blank" rel="noreferrer">AAS Journal Author Series</a>
+            </div></article>
+        <article class="research-project"><div class="research-figure"><img src="assets/research/fig11.png" alt="Joint and individual distributions of calcium and magnesium abundances in BP Tau" width="2132" height="2063" loading="lazy"></div>
+            <div><span class="eyebrow">Test study on BP Tau: Mg vs Ca abundances</span>
+                <h3>Mg depletion and sublimation fronts in rocky material</h3>
+                <p> The figure above shows the joint and individual distributions of estimated calcium and magnesium abundances in BP Tau. 
+                    Detecting depletion in both refractory elements points to dust-related processes in the disk. Their differing abundances
+                     may reflect dust drift combined with different sublimation temperatures (about 1600 K for Ca-bearing material
+                      and 1400 K for Mg-bearing material), which affect how each element reaches the inner disk.</p>
+                     <a class="research-button" href="https://iopscience.iop.org/article/10.3847/1538-4357/ae070c" 
+                     target="_blank" rel="noreferrer">Micolta et al. 2025, ApJ, 993, 218</a>
+            </div></article>
+      </div>
+    </section>
+    <section class="research-project-panel research-project-panel--lower" aria-labelledby="sed-title">
+      <div class="research-panel-image research-panel-image--figure"><img src="assets/research/fig6.png" alt="Spectral energy distribution model of BP Tau" width="1417" height="732" loading="lazy"></div>
+      <div class="research-panel-copy">
+        <!-- <p class="eyebrow">Research · Project highlight</p> -->
+        <h2 id="sed-title">Connecting the accretion flows with the disk using the SED</h2>
+        <p>I used BP Tau as a test case to connect the chemical composition inferred from accretion flows with the dust properties
+             revealed by its spectral energy distribution (SED). Modeling the accretion lines showed calcium depletion in the material
+              reaching the star, pointing to depletion in the innermost disk gas. Detailed SED modeling revealed a small cavity within 10 AU,
+               consistent with submillimeter imaging, and a magnesium-to-iron ratio that decreases toward the star. Together, these results
+                connect the dust properties of the disk with the composition of material accreting onto the star.</p>
+        <a class="research-panel-link" href="https://iopscience.iop.org/article/10.3847/1538-4357/ae070c" target="_blank" rel="noreferrer">Micolta et al. 2025, ApJ, 993, 218</a>
+      </div>
+    </section>
+  </main>
+  <div class="wrap">
+    <footer>
+      <span>© 2026 Marbely Micolta</span>
+      <div class="footer-profiles" aria-label="Professional profiles">
+        <a class="footer-profile" href="https://orcid.org/0000-0001-8022-4378" target="_blank" rel="noreferrer" aria-label="ORCID" title="ORCID"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M9 8.5h2.1v7H9zm0-2.5h2.1v1.5H9zM13 8.5h2.1a3.5 3.5 0 1 1 0 7H13zm2 1.8v3.4h.1a1.7 1.7 0 1 0 0-3.4z"></path></svg></a>
+        <a class="footer-profile" href="https://ui.adsabs.harvard.edu/search/p_=0&amp;q=author%3A%22Micolta%2C%20Marbely%22&amp;sort=date%20desc%2C%20bibcode%20desc" target="_blank" rel="noreferrer" aria-label="NASA ADS" title="NASA ADS"><span class="ads-mark" aria-hidden="true">ADS</span></a>
+        <a class="footer-profile" href="https://github.com/marmicolta" target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-3 18.51c.48.09.66-.21.66-.46v-1.68c-2.69.58-3.26-1.14-3.26-1.14-.44-1.12-1.07-1.42-1.07-1.42-.88-.6.07-.59.07-.59.97.07 1.48.99 1.48.99.87 1.48 2.29 1.05 2.85.8.09-.62.34-1.05.62-1.29-2.15-.24-4.4-1.08-4.4-4.79 0-1.06.38-1.92.99-2.6-.1-.24-.43-1.23.09-2.57 0 0 .81-.26 2.63.99A9.1 9.1 0 0 1 12 8.95c.82 0 1.65.11 2.42.33 1.82-1.25 2.63-.99 2.63-.99.52 1.34.19 2.33.09 2.57.62.68.99 1.54.99 2.6 0 3.72-2.26 4.55-4.41 4.79.35.3.66.89.66 1.8v1.34c0 .25.17.55.67.46A9.5 9.5 0 0 0 12 2.5z"></path></svg></a>
+        <a class="footer-profile" href="mailto:mmicolta@carnegiescience.edu" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.5h17A1.5 1.5 0 0 1 22 7v10a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 17V7a1.5 1.5 0 0 1 1.5-1.5zm.6 2 7.9 5.5 7.9-5.5H4.1zm15.9 9V9.3l-7.4 5.1a1 1 0 0 1-1.2 0L4 9.3v7.2c0 .3.2.5.5.5h15c.3 0 .5-.2.5-.5z"></path></svg></a>
+      </div>
+      <div class="footer-nav"><a href="index.html#top">Home ↑</a></div>
+    </footer>
+  </div>
+</body>
+</html>
