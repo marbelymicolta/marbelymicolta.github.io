@@ -1,0 +1,6 @@
+# macOS junk
+.DS_Store
+
+# Original full-size photos — the site only uses the optimized copies in assets/web/
+assets/outreach/
+assets/about/
